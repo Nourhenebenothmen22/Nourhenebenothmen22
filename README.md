@@ -111,9 +111,6 @@
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nourhenebenothmen22&bg_color=0B1020&color=89B4FA&line=6C63FF&point=FFFFFF&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/Nourhenebenothmen22/Nourhenebenothmen22/output/snake-dark.svg" alt="Contribution snake animation" />
-</p>
 
 ---
 

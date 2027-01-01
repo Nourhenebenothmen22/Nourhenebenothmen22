@@ -1,175 +1,127 @@
-<!-- ===================== 1. HERO HEADER BANNER ===================== -->
+<!-- HERO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,100:6C63FF&height=220&section=header&text=Nourhene%20Ben%20Othmen&fontSize=46&fontColor=FFFFFF&fontAlignY=45" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:3B2F8F,100:6C63FF&height=240&section=header&text=Nourhene%20Ben%20Othmen&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineering&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Nourhene Ben Othmen" />
 </p>
 
-<!-- ===================== 2. TYPING ANIMATION ===================== -->
 <p align="center">
   <a href="https://github.com/Nourhenebenothmen22">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=89B4FA&center=true&vCenter=true&width=900&lines=Software+Engineering+Student+@+iTeam+University;Specializing+in+AI+and+Data+Science;Co-Founder+of+TechBridge+and+IEEE+Leader;Building+Autonomous+Agents+and+Scalable+SaaS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=89B4FA&center=true&vCenter=true&width=800&lines=Intern+%40+CloudiaSys;Software+Engineering+Student+%40+iTeam+University;AI+and+Data+Science;Co-Founder+of+TechBridge;Building+Autonomous+Agents+and+SaaS+Platforms" alt="Typing animation" />
   </a>
 </p>
 
-<!-- ===================== 3. METRICS & STATUS BADGES ===================== -->
 <p align="center">
-  <a href="https://github.com/Nourhenebenothmen22">
-    <img src="https://komarev.com/ghpvc/?username=Nourhenebenothmen22&style=for-the-badge&color=6C63FF&labelColor=0B1020&label=PROFILE+VIEWS" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/Nourhenebenothmen22?tab=repositories">
-    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-76-89B4FA?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020" alt="Repositories" />
-  </a>
-  <a href="https://github.com/Nourhenebenothmen22?tab=stars">
-    <img src="https://img.shields.io/badge/STARS-4-F59E0B?style=for-the-badge&logo=star&logoColor=white&labelColor=0B1020" alt="Stars" />
-  </a>
-  <a href="https://www.linkedin.com/in/nourhene-ben-othmen-a811ab221/">
-    <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20OPPORTUNITIES-22C55E?style=for-the-badge&logo=target&logoColor=white&labelColor=0B1020" alt="Status Badge" />
-  </a>
-  <a href="mailto:benothmennourhen8@gmail.com">
-    <img src="https://img.shields.io/badge/MOBILITY-NATIONAL%20%26%20INTERNATIONAL-3B82F6?style=for-the-badge&logo=globe&logoColor=white&labelColor=0B1020" alt="Mobility Scope" />
-  </a>
+  <a href="https://www.linkedin.com/in/nourhene-ben-othmen-a811ab221/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn" /></a>
+  <a href="mailto:benothmennourhen8@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email" /></a>
+  <a href="https://wa.me/21621832010"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1020" alt="WhatsApp" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Nourhenebenothmen22&style=flat-square&color=6C63FF&label=Profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FNourhenebenothmen22&query=%24.public_repos&label=Public%20repos&color=89B4FA&style=flat-square" alt="Public repositories" />
+  <img src="https://img.shields.io/github/stars/Nourhenebenothmen22?affiliations=OWNER&style=flat-square&color=F59E0B&label=Stars" alt="Stars" />
+  <img src="https://img.shields.io/badge/Open%20to-PFE%20%26%20Junior%20roles-22C55E?style=flat-square" alt="Open to opportunities" />
 </p>
 
 ---
 
-<!-- ===================== ABOUT ME (RECRUITER PROFILE) ===================== -->
+## 👩‍💻 About Me
+
 <table>
   <tr>
-    <td width="28%" align="center" valign="middle">
-      <a href="https://github.com/Nourhenebenothmen22">
-        <img src="https://github.com/Nourhenebenothmen22.png" width="175" alt="Nourhene Ben Othmen" />
-      </a>
-      <br/><br/>
-      <b>Nourhene Ben Othmen</b>
-      <br/>
-      <sub>Software Engineering Student & Community Leader</sub>
-      <br/><br/>
-      <a href="https://www.linkedin.com/in/nourhene-ben-othmen-a811ab221/">
-        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-      </a>
+    <td width="25%" align="center">
+      <img src="https://github.com/Nourhenebenothmen22.png" width="170" alt="Nourhene Ben Othmen" />
     </td>
-    <td width="72%" valign="top">
-      <h3>👩‍💻 About Me</h3>
-      <p>
-        I am a <b>Software Engineering Student</b> specializing in <b>Artificial Intelligence & Data Science</b> at <b>iTeam University</b>, backed by an academic foundation in <b>Networks & Telecommunications</b> from the <b>University of Carthage</b>.
-      </p>
-      <p>
-        Driven by <b>curiosity, autonomy, and tangible impact</b>, I combine technical execution with active leadership to build systems that solve genuine problems for students, developers, and businesses:
-      </p>
-      <ul>
-        <li>🎓 <b>Dual Academic Strength:</b> Strong engineering foundation bridging software architecture, AI algorithms, and networking fundamentals.</li>
-        <li>🏛️ <b>Leadership & Community Impact:</b> <b>Co-Founder of TechBridge</b> (mentoring students & hosting tech workshops), former <b>General Secretary of IEEE Student Branch</b> (coordinating major technological events), and <b>HR Lead @ IEEE Computer Society</b>.</li>
-        <li>🚀 <b>Autonomous Problem-Solver:</b> Creator of 24/7 background AI daemons (PFE-IA Hunter & AI Freelance Hunter) designed to automate opportunity tracking and eliminate manual search.</li>
-        <li>🗣️ <b>Multilingual Professional:</b> Bilingual French (C1), Fluent English, Native Arabic, and conversational German.</li>
-        <li>🎯 <b>Target:</b> Actively seeking <b>PFE (Graduation Internship) & Junior Software / AI Engineering opportunities</b> (National & International mobility).</li>
-      </ul>
+    <td width="75%">
+      <p>Software Engineering student specializing in <b>Artificial Intelligence & Data Science</b> at <b>iTeam University</b>, with a background in <b>Networks & Telecommunications</b> from the <b>University of Carthage</b>.</p>
+      <p>I build systems that solve real problems for students, developers and businesses.</p>
+      <p>🗣️ Arabic (native) · French (C1) · English (fluent) · German (conversational)<br/>
+      🌍 Available for national and international mobility</p>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- ===================== WHAT I'M DOING RIGHT NOW ===================== -->
-## ⚡ What I'm Doing Right Now
+## 💼 Experience & Leadership
 
-- 🎯 **PFE-IA Hunter (Autonomous 24/7 Daemon):** Running a personal AI bot that executes continuously in background via Docker. Whenever the system starts, it automatically fetches and evaluates the latest PFE internships and Junior tech opportunities on a national and international scale, sending real-time alerts via **Telegram** and syncing them to **Google Sheets**.
-- 💼 **AI Freelance Hunter (Autonomous 24/7 Daemon):** Operating my personal bot powered by **Open Clove** that continuously scans freelance channels (Tunisia dev groups, Arab platforms like Khamsat & Mostaql, and global portals like RemoteOK & Jobicy) to alert me about new freelance projects in real time.
-- 🏫 **Khademni Teacher Recruitment SaaS:** Shipping an enterprise recruitment platform (240+ commits) featuring in-process AI matching using ONNX vector embeddings, PostgreSQL pgvector, and BM25 Reciprocal Rank Fusion.
-- 📄 **RISALATECH (career-docs-ai):** Maintaining an AI SaaS platform for automated multilingual HR documents (English, French, Arabic).
-
----
-
-<!-- ===================== FLAGSHIP REPOSITORIES ===================== -->
-## 🚀 Flagship Repositories (Verified from Official Codebases)
-
-| Repository | Focus & Real Architecture | Commits | Tech Stack | Link |
-| :--- | :--- | :---: | :--- | :---: |
-| 🎯 **PFE-IA Hunter** | **Personal Autonomous Bot:** Continuous 24/7 daemon scouting PFE internships and Junior tech positions globally. Powered by **Open Clove**, Docker containerization, Telegram instant push notifications, and Google Sheets synchronization. | **24/7 Daemon** | `Python` `Open Clove` `Docker` `Telegram Bot` `Google Sheets` | [View Repo ↗](https://github.com/Nourhenebenothmen22/ai-freelance-hunter) |
-| 💼 **AI Freelance Hunter** | **Personal Autonomous Bot:** Real-time freelance gig aggregator scouting Tunisian, Arab, and international platforms. Runs as a continuous daemon with auto-fetch on system boot. 100% tests passed (65/65). | **24/7 Daemon** | `Python` `Open Clove` `Docker` `HTTPX` `Telegram` | [View Repo ↗](https://github.com/Nourhenebenothmen22/ai-freelance-hunter) |
-| 🏫 **Khademni** | **Enterprise Teacher Recruitment Platform:** Multi-tenant SaaS platform featuring explainable AI matching with 384-dim ONNX embeddings, PostgreSQL pgvector, and BM25 Reciprocal Rank Fusion (RRF). | **240+** | `TypeScript` `PostgreSQL (pgvector)` `ONNX` `Docker` | [View Repo ↗](https://github.com/Nourhenebenothmen22/Khademni) |
-| 🤖 **Khedma_AI** | **AI Recruitment SaaS:** Production-grade automated job description generator and candidate evaluation platform. | **160+** | `Node.js 20` `TypeScript` `TailwindCSS` `REST API` | [View Repo ↗](https://github.com/Nourhenebenothmen22/Khedma_AI) |
-| 📄 **RISALATECH** (`career-docs-ai`) | **Multilingual HR Document Generator:** Production SaaS generating professional motivation and recommendation letters in English, French, and Arabic. | **140+** | `JavaScript` `Node.js` `Docker` `SaaS Architecture` | [View Repo ↗](https://github.com/Nourhenebenothmen22/career-docs-ai) |
+| Role | Organization | Highlights |
+| :--- | :--- | :--- |
+| 🟢 **Intern** | **CloudiaSys** | Software engineering internship |
+| 🚀 **Co-Founder** | **TechBridge** | Student mentoring and tech workshops |
+| 🏛️ **Former General Secretary** | **IEEE Student Branch** | Coordination of major technology events |
+| 🤝 **HR Lead** | **IEEE Computer Society** | Team and member management |
 
 ---
 
-<!-- ===================== TECHNICAL ARSENAL ===================== -->
-## 🛠️ Technical Arsenal
+## ⚡ Currently Building
 
-### 🧠 Artificial Intelligence, GenAI & Vector Search
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0B1020" alt="Python"/>
-  <img src="https://img.shields.io/badge/AI%20Engine-Open%20Clove-6C63FF?style=for-the-badge&logo=probot&logoColor=white&labelColor=0B1020" alt="Open Clove"/>
-  <img src="https://img.shields.io/badge/Vector%20Search-pgvector%20%7C%20ONNX-336791?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0B1020" alt="pgvector ONNX"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0B1020" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white&labelColor=0B1020" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0B1020" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0B1020" alt="NumPy"/>
-</p>
-
-### ⚙️ Backend, Systems & APIs
-<p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0B1020" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0B1020" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=0B1020" alt="Express"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0B1020" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0B1020" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=postman&logoColor=white&labelColor=0B1020" alt="REST APIs"/>
-</p>
-
-### 🐳 DevOps, Daemons & Integrations
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-24%2F7%20Daemons-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0B1020" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Telegram%20Bot-Instant%20Alerts-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B1020" alt="Telegram Bot"/>
-  <img src="https://img.shields.io/badge/Google%20Sheets-API%20Sync-34A853?style=for-the-badge&logo=googlesheets&logoColor=white&labelColor=0B1020" alt="Google Sheets"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=0B1020" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0B1020" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white&labelColor=0B1020" alt="CI/CD"/>
-</p>
-
-### 🗄️ Databases & Storage
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0B1020" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0B1020" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=0B1020" alt="Redis"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 PFE-IA Hunter</h3>
+      A 24/7 Docker daemon that finds and evaluates PFE internships and junior roles, sends <b>Telegram</b> alerts and syncs to <b>Google Sheets</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3>💼 AI Freelance Hunter</h3>
+      A real-time agent, powered by <b>Open Clove</b>, that scans Tunisian groups, Khamsat, Mostaql, RemoteOK and Jobicy.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🏫 Khademni</h3>
+      Teacher recruitment SaaS with explainable AI matching: ONNX embeddings, pgvector and BM25 rank fusion.
+    </td>
+    <td valign="top">
+      <h3>📄 RISALATECH</h3>
+      AI SaaS generating HR documents in English, French and Arabic.
+    </td>
+  </tr>
+</table>
 
 ---
 
-<!-- ===================== LIVE GITHUB ANALYTICS (SLEEK & COMPACT) ===================== -->
-## 📊 GitHub Activity & Consistency
+## 🚀 Flagship Projects
+
+| Project | What it does | Commits | Stack |
+| :--- | :--- | :---: | :--- |
+| 🏫 [**Khademni**](https://github.com/Nourhenebenothmen22/Khademni) | Multi-tenant recruitment platform with AI matching | 240+ | `TypeScript` `pgvector` `ONNX` `Docker` |
+| 🤖 [**Khedma_AI**](https://github.com/Nourhenebenothmen22/Khedma_AI) | Job description generation and candidate evaluation | 160+ | `Node.js` `TypeScript` `Tailwind` |
+| 📄 [**career-docs-ai**](https://github.com/Nourhenebenothmen22/career-docs-ai) | Multilingual motivation and recommendation letters | 140+ | `JavaScript` `Node.js` `Docker` |
+| 💼 [**AI Freelance Hunter**](https://github.com/Nourhenebenothmen22/ai-freelance-hunter) | Autonomous freelance opportunity aggregator (65/65 tests passing) | 24/7 | `Python` `HTTPX` `Telegram` |
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=Nourhenebenothmen22&theme=tokyonight&hide_border=true&background=0B1020&ring=6C63FF&fire=6C63FF&currStreakNum=89B4FA&sideNums=89B4FA&currStreakLabel=6C63FF&timezone=Africa%2FTunis" alt="GitHub Streak Stats" />
-  &nbsp;&nbsp;
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nourhenebenothmen22&theme=tokyonight" alt="Top Languages Card" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,nodejs,express,ts,js,tailwind&perline=9" alt="AI and backend stack" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,linux,git,github,githubactions,postman&perline=9" alt="Data and DevOps stack" />
+</p>
+
+<p align="center"><sub>Also: Pandas · NumPy · pgvector · ONNX · Open Clove · Telegram Bot API · Google Sheets API</sub></p>
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=Nourhenebenothmen22&theme=tokyonight&hide_border=true&background=0B1020&ring=6C63FF&fire=6C63FF&timezone=Africa%2FTunis" alt="GitHub streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nourhenebenothmen22&theme=tokyonight" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="85%" src="https://ghchart.rshah.org/6C63FF/Nourhenebenothmen22" alt="Contribution Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nourhenebenothmen22&bg_color=0B1020&color=89B4FA&line=6C63FF&point=FFFFFF&area=true&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/Nourhenebenothmen22/Nourhenebenothmen22/output/snake-dark.svg" alt="Contribution snake animation" />
 </p>
 
 ---
 
-<!-- ===================== CONNECT & SOCIALS ===================== -->
-## 📬 Let's Connect & Collaborate
+<p align="center"><b>📬 Let's build something together.</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nourhene-ben-othmen-a811ab221/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Nourhenebenothmen22" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020" alt="GitHub"/>
-  </a>
-  <a href="mailto:benothmennourhen8@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1020" alt="Email"/>
-  </a>
-  <a href="https://wa.me/21621832010" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1020" alt="WhatsApp"/>
-  </a>
-</p>
-
----
-
-<!-- ===================== FOOTER BANNER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:0B1020&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:0B1020&height=130&section=footer&animation=twinkling" width="100%" alt="Footer" />
 </p>

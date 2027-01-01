@@ -1,7 +1,4 @@
-<!-- HERO -->
-<p align="center">
-  <img src="./header.svg" width="100%" alt="Nourhene Ben Othmen" />
-</p>
+
 
 <p align="center">
   <a href="https://github.com/Nourhenebenothmen22">

@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:0B1020&height=130&section=header&animation=twinkling" width="100%" alt="Header" />
+</p>
+
+<h1 align="center">Nourhene Ben Othmen</h1>
+
+<p align="center">
   <a href="https://github.com/Nourhenebenothmen22">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=89B4FA&center=true&vCenter=true&width=800&lines=Intern+%40+CloudiaSys;Software+Engineering+Student+%40+iTeam+University;AI+and+Data+Science;Co-Founder+of+TechBridge;Building+Autonomous+Agents+and+SaaS+Platforms" alt="Typing animation" />
   </a>

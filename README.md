@@ -27,14 +27,20 @@
       <img src="https://github.com/Nourhenebenothmen22.png" width="170" alt="Nourhene Ben Othmen" />
     </td>
     <td width="75%">
-      <p>Software Engineering student specializing in <b>Artificial Intelligence & Data Science</b> at <b>iTeam University</b>, with a background in <b>Networks & Telecommunications</b> from the <b>University of Carthage</b>.</p>
-      <p>I build systems that solve real problems for students, developers and businesses.</p>
-      <p>🗣️ Arabic (native) · French (C1) · English (fluent) · German (conversational)<br/>
-      🌍 Available for national and international mobility</p>
+      <p>Passionate <b>Software Engineering student</b> specializing in <b>Artificial Intelligence & Data Science</b> at <b>iTeam University</b>, with a background in <b>Networks & Telecommunications</b> from the <b>University of Carthage</b>.</p>
+      <p>I turn ideas into working solutions for students, developers and businesses, and I am determined to grow into an <b>accomplished AI Engineer</b>.</p>
+      <p>
+        🚀 <b>Autonomous:</b> I take projects from idea to deployment and learn fast along the way.<br/>
+        🤝 <b>Team player:</b> I enjoy collaborating, sharing knowledge and helping a team succeed.<br/>
+        🔥 <b>Enthusiastic:</b> Curious, motivated and always ready for the next challenge.
+      </p>
+      <p>
+        🗣️ <b>Languages:</b> Arabic (native) · French (C1) · English (fluent) · German (conversational)<br/>
+        🌍 <b>Mobility:</b> Open to national and international opportunities
+      </p>
     </td>
   </tr>
 </table>
-
 ---
 
 ## 💼 Professional Experience

@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <a href="https://github.com/Nourhenebenothmen22">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=89B4FA&center=true&vCenter=true&width=800&lines=Intern+%40+CloudiaSys;Software+Engineering+Student+%40+iTeam+University;AI+and+Data+Science;Co-Founder+of+TechBridge;Building+Autonomous+Agents+and+SaaS+Platforms" alt="Typing animation" />
@@ -39,14 +37,24 @@
 
 ---
 
-## 💼 Experience & Leadership
+## 💼 Professional Experience
+
+| Role | Organization | Year |
+| :--- | :--- | :---: |
+| 🟢 **Intern** | **CloudiaSys** | Present |
+| 🔹 **Intern** | **Nexion Technologies** | — |
+| 🔹 **Intern** | **iTeam University** | 2026 |
+| 🔹 **Intern** | **OMMP, Tunis** | 2024 |
+
+---
+
+## 🤝 Community & Leadership
 
 | Role | Organization | Highlights |
 | :--- | :--- | :--- |
-| 🟢 **Intern** | **CloudiaSys** | Software engineering internship |
 | 🚀 **Co-Founder** | **TechBridge** | Student mentoring and tech workshops |
 | 🏛️ **Former General Secretary** | **IEEE Student Branch** | Coordination of major technology events |
-| 🤝 **HR Lead** | **IEEE Computer Society** | Team and member management |
+| 👥 **HR Lead** | **IEEE Computer Society** | Team and member management |
 
 ---
 
@@ -110,7 +118,6 @@
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nourhenebenothmen22&bg_color=0B1020&color=89B4FA&line=6C63FF&point=FFFFFF&area=true&hide_border=true" alt="Activity graph" />
 </p>
-
 
 ---
 

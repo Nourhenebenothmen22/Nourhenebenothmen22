@@ -1,6 +1,6 @@
 <!-- HERO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:3B2F8F,100:6C63FF&height=240&section=header&text=Nourhene%20Ben%20Othmen&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Software%20Engineering&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Nourhene Ben Othmen" />
+  <img src="./header.svg" width="100%" alt="Nourhene Ben Othmen" />
 </p>
 
 <p align="center">

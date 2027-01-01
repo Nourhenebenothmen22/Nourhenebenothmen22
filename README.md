@@ -42,7 +42,7 @@
 | Role | Organization | Year |
 | :--- | :--- | :---: |
 | 🟢 **Intern** | **CloudiaSys** | Present |
-| 🔹 **Intern** | **Nexion Technologies** | — |
+| 🔹 **Intern** | **Nexion Technologies** | 2026 |
 | 🔹 **Intern** | **iTeam University** | 2026 |
 | 🔹 **Intern** | **OMMP, Tunis** | 2024 |
 

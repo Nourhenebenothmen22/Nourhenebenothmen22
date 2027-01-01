@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:6C63FF,100:89B4FA&height=250&section=header&text=Nourhene%20Ben%20Othmen&fontSize=52&fontColor=FFFFFF&fontAlignY=40&animation=twinkling" width="100%" alt="Nourhene Ben Othmen" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:6C63FF,100:89B4FA&height=250&section=header&text=Nourhene%20Ben%20Othmen&fontSize=50&fontColor=6C63FF&animation=fadeIn" width="100%" alt="Nourhene Ben Othmen" />
 </p>
 <h1 align="center">Nourhene Ben Othmen</h1>
 
